@@ -50,7 +50,7 @@
 
   /* route strip */
   .route{margin-top:34px;padding-top:22px;border-top:1px solid rgba(255,255,255,.22)}
-  .route ol{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);position:relative}
+  .route ol{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);position:relative}
   .route ol::before{content:"";position:absolute;left:6px;right:6px;top:6px;border-top:2px dashed rgba(255,255,255,.45)}
   .route li{position:relative;padding-top:22px;font-size:.78rem;line-height:1.35}
   .route li::before{content:"";position:absolute;left:0;top:0;width:13px;height:13px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(217,164,65,.25)}
@@ -148,9 +148,9 @@
 <!-- HERO -->
 <header class="hero">
   <div class="wrap">
-    <div class="eyebrow">11 days · Tel Aviv · Milan</div>
+    <div class="eyebrow">11 days · Tel Aviv · Milan · Lake Como</div>
     <h1>Israel <em>&amp;</em> Milan</h1>
-    <div class="sub">Jason's wedding, then Christmas in Italy</div>
+    <div class="sub">Jason's wedding, then Christmas in Milan and on Lake Como</div>
     <div class="dates">December 20 – 30, 2026 · David, Jenifer, Jacqueline &amp; Sage</div>
     <div class="stat-row">
       <div class="stat"><b>11</b><span>Days</span></div>
@@ -160,10 +160,11 @@
     </div>
     <div class="route" aria-label="Route">
       <ol>
-        <li><b>SFO</b><span>Dec 20 · depart</span></li>
+        <li><b>SFO</b><span>Dec 20</span></li>
         <li><b>Tel Aviv</b><span>Dec 21 – 24</span></li>
-        <li><b>Milan</b><span>Dec 24 – 30</span></li>
-        <li><b>SFO</b><span>Dec 30 · home</span></li>
+        <li><b>Milan</b><span>Dec 24 – 28</span></li>
+        <li><b>Como</b><span>Dec 28 – 30</span></li>
+        <li><b>SFO</b><span>Dec 30</span></li>
       </ol>
     </div>
   </div>
@@ -173,8 +174,8 @@
 <nav aria-label="Jump to"><div class="wrap">
   <a href="#logistics" class="key">Logistics</a>
   <a href="#d1">Dec 20</a><a href="#d2">Dec 21</a><a href="#d3">Dec 22–23</a>
-  <a href="#d4">Dec 24</a><a href="#d5">Dec 25</a><a href="#d6">Dec 26</a>
-  <a href="#d7">Dec 27–29</a><a href="#d8">Dec 30</a>
+  <a href="#d4">Dec 24</a><a href="#d5">Dec 25</a><a href="#d6">Dec 26–27</a>
+  <a href="#d7">Dec 28</a><a href="#d8">Dec 29</a><a href="#d9">Dec 30</a>
 </div></nav>
 
 <main class="wrap">
@@ -230,8 +231,10 @@
   <div class="card">
     <div class="h"><span class="ico" style="background:var(--gold)">🛏</span> Where we're staying</div>
     <div class="status-row"><span class="nm">Israel · Dec 21 – 24 (3 nights)</span><span class="pill booked">Jason ✓</span></div>
-    <div class="status-row"><span class="nm">Milan · Dec 24 – 30 (6 nights)</span><span class="pill todo">to book</span></div>
-    <p class="note">Milan check-in will be late on Christmas Eve, so the place needs late arrival.</p>
+    <div class="status-row"><span class="nm">Milan · Dec 24 – 28 (4 nights)</span><span class="pill booked">booked ✓</span></div>
+    <p class="note" style="margin:-2px 0 6px">Two-bedroom apartment near the Duomo. Check-in closes at 11:30 PM on Christmas Eve.</p>
+    <div class="status-row"><span class="nm">Como · Dec 28 – 30 (2 nights)</span><span class="pill booked">booked ✓</span></div>
+    <p class="note" style="margin:-2px 0 0">Two-bedroom apartment in the pedestrian old town. Check-in from 4 PM.</p>
   </div>
 
   <!-- GETTING AROUND -->
@@ -240,12 +243,22 @@
     <div class="status-row"><span class="nm">Israel · Dec 21 – 24</span><span class="pill booked">Jason ✓</span></div>
     <div class="status-row"><span class="nm">Sage's Malpensa arrival · Dec 24, 6:30 PM</span><span class="pill todo">to plan</span></div>
     <div class="status-row"><span class="nm">Malpensa → Milan · Dec 24, after 9:10 PM</span><span class="pill todo">to plan</span></div>
-    <div class="status-row"><span class="nm">Lake Como day trip</span><span class="pill todo">idea</span></div>
+    <div class="status-row"><span class="nm">Milan → Como · Dec 28</span><span class="pill todo">to plan</span></div>
+    <div class="status-row"><span class="nm">Como → Malpensa · Dec 30, morning</span><span class="pill todo">to plan</span></div>
+  </div>
+
+  <!-- PLANS -->
+  <div class="card">
+    <div class="h"><span class="ico" style="background:var(--brick)">🍽</span> Meals &amp; outings</div>
+    <div class="status-row"><span class="nm">Christmas lunch · PanEVO at the Westin Palace · Dec 25</span><span class="pill todo">confirming</span></div>
+    <div class="status-row"><span class="nm">The Last Supper · Dec 26 or 27 only</span><span class="pill todo">to book</span></div>
+    <div class="status-row"><span class="nm">Heated boat tour on Lake Como · Dec 29</span><span class="pill todo">idea</span></div>
   </div>
 
   <!-- TO DO -->
   <div class="card">
     <div class="h"><span class="ico" style="background:var(--mist)">📋</span> Before we go</div>
+    <div class="status-row"><span class="nm">Tell the Milan apartment our arrival time</span><span class="pill todo">to do</span></div>
     <div class="status-row"><span class="nm">Pick seats on LY48 (free on this fare)</span><span class="pill todo">to do</span></div>
     <div class="status-row"><span class="nm">Pick four seats together, Frankfurt → SFO</span><span class="pill todo">to do</span></div>
     <div class="status-row"><span class="nm">Confirm checked bags for the flight home</span><span class="pill todo">to do</span></div>
@@ -288,32 +301,37 @@ const days=[
 
  {id:'d4',n:'24',date:'Thu · Dec 24',where:'Tel Aviv → Milan',title:'Christmas Eve, everyone in Milan',badge:['fly','✈ Travel day'],
   vibe:'Two routes, one airport, same night.',
-  body:"Sage connects through Zürich and lands at Malpensa first. The other three leave Tel Aviv in the early evening and land about two and a half hours later. Then into the city together, late, on Christmas Eve.",
-  stops:[['Morning','Last morning in Israel','Pack up and check out'],['3:30 PM','Sage lands Zürich','2h 05m layover, then LX1622 at 5:35 PM'],['5:50 PM','EL AL LY387 departs Tel Aviv','Ben Gurion T3 · seats 42A / 42B / 42C','https://www.elal.com/'],['6:30 PM','Sage lands Malpensa','About 2h 40m before the others','https://www.milanomalpensa-airport.com/en'],['9:10 PM','The rest land Malpensa, Terminal 1','Bags, then into Milan — check late train times or pre-book a car','https://www.malpensaexpress.it/en/']]},
+  body:"Sage connects through Zürich and lands at Malpensa first. The other three leave Tel Aviv in the early evening and land about two and a half hours later. Then into the city to the apartment near the Duomo, where check-in closes at 11:30 PM.",
+  stops:[['Morning','Last morning in Israel','Pack up and check out'],['3:30 PM','Sage lands Zürich','2h 05m layover, then LX1622 at 5:35 PM'],['5:50 PM','EL AL LY387 departs Tel Aviv','Ben Gurion T3 · seats 42A / 42B / 42C','https://www.elal.com/'],['6:30 PM','Sage lands Malpensa','About 2h 40m before the others','https://www.milanomalpensa-airport.com/en'],['9:10 PM','The rest land Malpensa, Terminal 1','Bags, then into Milan — check late train times or pre-book a car','https://www.malpensaexpress.it/en/'],['By 11:30 PM','Check in to the Milan apartment','Near the Duomo · someone meets us with the keys · check-in closes at 11:30 PM']]},
 
  {id:'d5',n:'25',date:'Fri · Dec 25',where:'Milan',title:'Christmas Day',badge:['fest','★ Buon Natale'],
   vibe:'Slow morning. Long lunch.',
-  body:"Christmas Day in Italy is quiet: most museums and shops are closed and many restaurants only take bookings. Plan on a walk past the Duomo and through the Galleria, and reserve Christmas lunch ahead.",
-  stops:[['Morning','Piazza del Duomo','The cathedral square and the Christmas tree','https://www.google.com/maps/search/Piazza+del+Duomo+Milano'],['Midday','Christmas lunch','To reserve ahead'],['Afternoon','Galleria Vittorio Emanuele II','Lights and a passeggiata','https://www.google.com/maps/search/Galleria+Vittorio+Emanuele+II']]},
+  body:"Christmas Day in Italy is quiet: most museums and shops are closed. A walk past the Duomo and through the Galleria, then Christmas lunch at PanEVO in the Westin Palace, a set tasting menu. The booking is still being confirmed.",
+  stops:[['Morning','Piazza del Duomo','The cathedral square and the Christmas tree','https://www.google.com/maps/search/Piazza+del+Duomo+Milano'],['Midday','Christmas lunch at PanEVO','Westin Palace · set tasting menu · being confirmed','https://www.google.com/maps/search/The+Westin+Palace+Milan'],['Afternoon','Galleria Vittorio Emanuele II','Lights and a passeggiata','https://www.google.com/maps/search/Galleria+Vittorio+Emanuele+II']]},
 
- {id:'d6',n:'26',date:'Sat · Dec 26',where:'Milan',title:'Santo Stefano',badge:['open','Open day'],
-  vibe:'Still a holiday. The city wakes back up.',
-  body:"December 26 is a public holiday in Italy too. Some sights reopen with holiday hours, so check before heading anywhere specific. Nothing planned yet.",
-  stops:[['All day','Open','Ideas welcome']]},
+ {id:'d6',n:'26',date:'Sat Dec 26 – Sun Dec 27',where:'Milan',title:'Two open days in Milan',badge:['open','Open days'],
+  vibe:'The city wakes back up.',
+  body:"December 26 is Santo Stefano, a public holiday in Italy, so check hours before heading anywhere specific. These are the only two days that work for the Last Supper: it is closed on Mondays and we leave Milan on Monday. Tickets need booking well ahead.",
+  stops:[['Sat or Sun','The Last Supper','To book · timed tickets, closed Mondays','https://cenacolovinciano.org/en/'],['One afternoon','Duomo and its rooftop terraces','Idea — best late in the day','https://www.google.com/maps/search/Duomo+di+Milano'],['Evenings','Open','Ideas welcome']]},
 
- {id:'d7',n:'27',date:'Sun Dec 27 – Tue Dec 29',where:'Milan + Lake Como',title:'Three open days',badge:['open','Open days'],
-  vibe:'The part we get to make up.',
-  body:"Three full days with nothing booked. Jenifer's idea so far is a winter day trip to Lake Como, about an hour north by train. Anything with timed tickets needs booking well ahead for Christmas week.",
-  stops:[['One day','Lake Como','Day trip idea — train from Milan to Como or Varenna','https://www.google.com/maps/search/Lake+Como'],['Two days','Milan','To plan'],['Tue evening','Last dinner','Pack for the flight home']]},
+ {id:'d7',n:'28',date:'Mon · Dec 28',where:'Milan → Como',title:'Up to the lake',
+  vibe:'Trade the city for the water.',
+  body:"Check out of the Milan apartment by 11 AM and head north to Como, under an hour by train. The Como apartment is in the pedestrian old town, a short walk from the lake, with check-in from 4 PM.",
+  stops:[['By 11 AM','Check out in Milan','Bags packed'],['Midday','Milan to Como','How we get there is still to plan','https://www.google.com/maps/dir/Milan/Como'],['From 4 PM','Check in to the Como apartment','Old town, pedestrian area · someone meets us there'],['Evening','Como old town and lakefront','Easy first walk','https://www.google.com/maps/search/Como+lakefront']]},
 
- {id:'d8',n:'30',date:'Wed · Dec 30',where:'Milan → San Francisco',title:'Fly home',badge:['fly','✈ Travel day'],
+ {id:'d8',n:'29',date:'Tue · Dec 29',where:'Lake Como',title:'A day on the lake',badge:['key','★ Lake day'],
+  vibe:'Winter light on the water.',
+  body:"One full day on Lake Como. Jenifer's idea is a heated winter boat tour leaving from Como city; nothing is booked yet. The rest of the day is open.",
+  stops:[['Daytime','Heated boat tour','Idea — operator and time to choose','https://www.google.com/maps/search/Lake+Como'],['Evening','Last dinner','Pack for the flight home']]},
+
+ {id:'d9',n:'30',date:'Wed · Dec 30',where:'Como → San Francisco',title:'Fly home',badge:['fly','✈ Travel day'],
   vibe:'All four, same flights, home by bedtime.',
-  body:"Everyone flies home together through Frankfurt. The layover is short and includes passport control, so move straight to the next gate. You gain nine hours flying west and land the same evening.",
-  stops:[['11:30 AM','Leave for Malpensa','Allow a real buffer for holiday traffic','https://www.milanomalpensa-airport.com/en'],['2:40 PM','Lufthansa LH5637 to Frankfurt','Row 10','https://www.lufthansa.com/'],['4:00 PM','Land Frankfurt','1h 25m to connect — passport control on the way'],['5:25 PM','LH9408 to San Francisco','Flown by United','https://www.united.com/'],['8:10 PM','Land SFO','Home']]},
+  body:"Check out in Como by 11 AM and drive to Malpensa, about an hour away. Everyone flies home together through Frankfurt. The layover is short and includes passport control, so move straight to the next gate. You gain nine hours flying west and land the same evening.",
+  stops:[['By 10:30 AM','Leave Como for Malpensa','Check out by 11 AM · car to the airport still to book','https://www.milanomalpensa-airport.com/en'],['2:40 PM','Lufthansa LH5637 to Frankfurt','Row 10','https://www.lufthansa.com/'],['4:00 PM','Land Frankfurt','1h 25m to connect — passport control on the way'],['5:25 PM','LH9408 to San Francisco','Flown by United','https://www.united.com/'],['8:10 PM','Land SFO','Home']]},
 ];
 
 const root=document.getElementById('days');
-const DK='israel-milan-2026-days-v1';
+const DK='israel-milan-2026-days-v2';
 let dsaved={};
 try{dsaved=JSON.parse(localStorage.getItem(DK))||{}}catch(e){}
 
