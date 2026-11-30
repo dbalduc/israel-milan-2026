@@ -174,8 +174,8 @@
 <nav aria-label="Jump to"><div class="wrap">
   <a href="#logistics" class="key">Logistics</a>
   <a href="#d1">Dec 20</a><a href="#d2">Dec 21</a><a href="#d3">Dec 22–23</a>
-  <a href="#d4">Dec 24</a><a href="#d5">Dec 25</a><a href="#d6">Dec 26–27</a>
-  <a href="#d7">Dec 28</a><a href="#d8">Dec 29</a><a href="#d9">Dec 30</a>
+  <a href="#d4">Dec 24</a><a href="#d5">Dec 25</a><a href="#d6">Dec 26</a>
+  <a href="#d7">Dec 27</a><a href="#d8">Dec 28</a><a href="#d9">Dec 29</a><a href="#d10">Dec 30</a>
 </div></nav>
 
 <main class="wrap">
@@ -224,7 +224,7 @@
     <div class="status-row"><span class="nm">Israel plans, start to finish</span><span class="pill booked">Jason ✓</span></div>
     <div class="status-row"><span class="nm">Hotel in Tel Aviv, Dec 21 – 24</span><span class="pill booked">booked ✓</span></div>
     <div class="status-row"><span class="nm">Getting around in Israel</span><span class="pill booked">Jason ✓</span></div>
-    <p class="note">Jason is running the Israel plans. Our hotel is booked, and the wedding schedule will land here once he shares it.</p>
+    <p class="note">Jason is running the Israel plans. Our hotel is booked. The wedding date and schedule will land here once we have them.</p>
   </div>
 
   <!-- STAYS -->
@@ -233,7 +233,7 @@
     <div class="status-row"><span class="nm">Tel Aviv · Dec 21 – 24 (3 nights)</span><span class="pill booked">booked ✓</span></div>
     <p class="note" style="margin:-2px 0 6px">Boutique hotel. One king and one twin bed confirmed.</p>
     <div class="status-row"><span class="nm">Milan · Dec 24 – 28 (4 nights)</span><span class="pill booked">booked ✓</span></div>
-    <p class="note" style="margin:-2px 0 6px">Two-bedroom apartment near the Duomo. Check-in closes at 11:30 PM on Christmas Eve.</p>
+    <p class="note" style="margin:-2px 0 6px">Two-bedroom apartment near the Duomo. Check-in is 3:00 to 11:30 PM; arriving later costs extra and has to be arranged with the host.</p>
     <div class="status-row"><span class="nm">Como · Dec 28 – 30 (2 nights)</span><span class="pill booked">booked ✓</span></div>
     <p class="note" style="margin:-2px 0 0">Two-bedroom apartment in the pedestrian old town. Check-in from 4 PM.</p>
   </div>
@@ -256,9 +256,14 @@
       <div>
         <div class="status-row"><span class="nm">Mon Dec 21 · Dinner in Tel Aviv</span><span class="pill todo">spot picked</span></div>
         <div class="status-row"><span class="nm">Fri Dec 25 · Christmas lunch · PanEVO at the Westin Palace</span><span class="pill todo">confirming</span></div>
-        <div class="status-row"><span class="nm">Sat Dec 26 · 7:30 PM · Dinner at Casa Savini Tartufi, Milan</span><span class="pill booked">booked ✓</span></div>
-        <div class="status-row"><span class="nm">Sun Dec 27 · 7:00 PM · Dinner at Piazza Repubblica, Milan</span><span class="pill booked">booked ✓</span></div>
-        <div class="status-row"><span class="nm">Dec 26 or 27 · The Last Supper</span><span class="pill todo">to book</span></div>
+        <div class="status-row"><span class="nm">Sat Dec 26 · The Last Supper</span><span class="pill todo">to book</span></div>
+        <div class="status-row"><span class="nm">Sat Dec 26 · 7:30 PM · Dinner at Casa Savini Tartufi</span><span class="pill booked">booked ✓</span></div>
+      </div>
+      <div>
+        <div class="status-row"><span class="nm">Sun Dec 27 · 9:30 AM · La Scala Museum tour</span><span class="pill booked">booked ✓</span></div>
+        <div class="status-row"><span class="nm">Sun Dec 27 · 12:00 PM · Lunch at La Volta at RH Milan</span><span class="pill booked">booked ✓</span></div>
+        <div class="status-row"><span class="nm">Sun Dec 27 · 3:30 PM · Duomo guided tour</span><span class="pill booked">booked ✓</span></div>
+        <div class="status-row"><span class="nm">Sun Dec 27 · 7:00 PM · Dinner at Piazza Repubblica</span><span class="pill booked">booked ✓</span></div>
       </div>
       <div>
         <div class="status-row"><span class="nm">Mon Dec 28 · 7:00 PM · Dinner at Yama-Sushi, Como</span><span class="pill booked">booked ✓</span></div>
@@ -301,7 +306,7 @@ const days=[
  {id:'d1',n:'20',date:'Sun · Dec 20',where:'San Francisco → Tel Aviv',title:'Wheels up',badge:['fly','✈ Travel day'],
   vibe:'One long flight, straight there.',
   body:"David, Jenifer and Jacqueline fly nonstop to Tel Aviv. It's a 13h 40m overnight, so the day mostly disappears into the flight. Sage stays home for a few more days and meets everyone in Milan.",
-  stops:[['11:00 AM','SFO International Terminal','EL AL runs its own security interview at check-in, so arrive a full three hours early','https://www.flysfo.com/'],['2:00 PM','EL AL LY48 departs','1 checked bag + 1 carry-on each','https://www.elal.com/']]},
+  stops:[['Before','SFO International Terminal','EL AL runs its own security interview at check-in, so allow extra time. Three hours is a sensible buffer','https://www.flysfo.com/'],['2:00 PM','EL AL LY48 departs','1 checked bag + 1 carry-on each','https://www.elal.com/']]},
 
  {id:'d2',n:'21',date:'Mon · Dec 21',where:'Tel Aviv',title:'Land in Israel',
   vibe:'Ten hours ahead of California. Take it easy.',
@@ -310,42 +315,47 @@ const days=[
 
  {id:'d3',n:'22',date:'Tue Dec 22 – Wed Dec 23',where:'Israel',title:"Jason's wedding + open time",badge:['key','♥ The wedding'],
   vibe:'The reason for the trip.',
-  body:"Two full days in Israel, all in Jason's hands, with the wedding in this window. His schedule goes here once he shares it. Back home, Sage flies out Wednesday evening.",
+  body:"Two full days in Israel with Jason's plans. The wedding is during our stay; its date and schedule go here once we have them. Back home, Sage flies out Wednesday evening.",
   stops:[['Per Jason','Jason’s wedding','Schedule to come from Jason'],['Wed 7:25 PM (California)','Sage departs SFO','Swiss LX39 overnight to Zürich · carry-on only','https://www.swiss.com/']]},
 
  {id:'d4',n:'24',date:'Thu · Dec 24',where:'Tel Aviv → Milan',title:'Christmas Eve, everyone in Milan',badge:['fly','✈ Travel day'],
   vibe:'Two routes, one airport, same night.',
-  body:"Sage connects through Zürich and lands at Malpensa first. The other three leave Tel Aviv in the early evening and land about two and a half hours later. Then into the city to the apartment near the Duomo, where check-in closes at 11:30 PM.",
-  stops:[['Morning','Last morning in Israel','Pack up and check out'],['3:30 PM','Sage lands Zürich','2h 05m layover, then LX1622 at 5:35 PM'],['5:50 PM','EL AL LY387 departs Tel Aviv','Ben Gurion T3 · seats 42A / 42B / 42C','https://www.elal.com/'],['6:30 PM','Sage lands Malpensa','About 2h 40m before the others','https://www.milanomalpensa-airport.com/en'],['9:10 PM','The rest land Malpensa, Terminal 1','Bags, then into Milan — check late train times or pre-book a car','https://www.malpensaexpress.it/en/'],['By 11:30 PM','Check in to the Milan apartment','Near the Duomo · someone meets us with the keys · check-in closes at 11:30 PM']]},
+  body:"Sage connects through Zürich and lands at Malpensa first. The other three leave Tel Aviv in the early evening and land about two and a half hours later. Then into the city to the apartment near the Duomo. Check-in runs until 11:30 PM; later than that costs extra and has to be arranged with the host.",
+  stops:[['Morning','Last morning in Israel','Pack up and check out'],['3:30 PM','Sage lands Zürich','2h 05m layover, then LX1622 at 5:35 PM'],['5:50 PM','EL AL LY387 departs Tel Aviv','Ben Gurion T3 · seats 42A / 42B / 42C','https://www.elal.com/'],['6:30 PM','Sage lands Malpensa','About 2h 40m before the others','https://www.milanomalpensa-airport.com/en'],['9:10 PM','The rest land Malpensa, Terminal 1','Bags, then into Milan — check late train times or pre-book a car','https://www.malpensaexpress.it/en/'],['Tonight','Check in to the Milan apartment','Near the Duomo · someone meets us with the keys · check-in until 11:30 PM, later by arrangement']]},
 
  {id:'d5',n:'25',date:'Fri · Dec 25',where:'Milan',title:'Christmas Day',badge:['fest','★ Buon Natale'],
   vibe:'Slow morning. Long lunch.',
-  body:"Christmas Day in Italy is quiet: most museums and shops are closed. A walk past the Duomo and through the Galleria, then Christmas lunch at PanEVO in the Westin Palace, a set tasting menu. The booking is still being confirmed.",
-  stops:[['Morning','Piazza del Duomo','The cathedral square and the Christmas tree','https://www.google.com/maps/search/Piazza+del+Duomo+Milano'],['Midday','Christmas lunch at PanEVO','Westin Palace · set tasting menu · being confirmed','https://www.google.com/maps/search/The+Westin+Palace+Milan'],['Afternoon','Galleria Vittorio Emanuele II','Lights and a passeggiata','https://www.google.com/maps/search/Galleria+Vittorio+Emanuele+II']]},
+  body:"Christmas Day in Italy is quiet: most museums and shops are closed. The one plan is Christmas lunch at PanEVO in the Westin Palace, a set tasting menu; the booking is still being confirmed and the time is not set. A walk past the Duomo and through the Galleria is a suggestion for the rest of the day.",
+  stops:[['Idea','Piazza del Duomo','The cathedral square and the Christmas tree','https://www.google.com/maps/search/Piazza+del+Duomo+Milano'],['Lunch','Christmas lunch at PanEVO','Westin Palace · set tasting menu · being confirmed, time not set','https://www.google.com/maps/search/The+Westin+Palace+Milan'],['Idea','Galleria Vittorio Emanuele II','Lights and a passeggiata','https://www.google.com/maps/search/Galleria+Vittorio+Emanuele+II']]},
 
- {id:'d6',n:'26',date:'Sat Dec 26 – Sun Dec 27',where:'Milan',title:'Two days in Milan',
-  vibe:'The city wakes back up.',
-  body:"December 26 is Santo Stefano, a public holiday in Italy, so check hours before heading anywhere specific. These are the only two days that work for the Last Supper: it is closed on Mondays and we leave Milan on Monday. Tickets need booking well ahead. Dinner is booked both nights.",
-  stops:[['Sat or Sun','The Last Supper','To book · timed tickets, closed Mondays','https://cenacolovinciano.org/en/'],['One afternoon','Duomo and its rooftop terraces','Idea — best late in the day','https://www.google.com/maps/search/Duomo+di+Milano'],['Sat 7:30 PM','Dinner at Casa Savini Tartufi','Booked for four','https://www.google.com/maps/search/Casa+Savini+Tartufi+Milano'],['Sun 7:00 PM','Dinner at Piazza Repubblica','Booked for four','https://www.google.com/maps/search/Ristorante+Piazza+Repubblica+Milano']]},
+ {id:'d6',n:'26',date:'Sat · Dec 26',where:'Milan',title:'Santo Stefano',
+  vibe:'The open day in Milan.',
+  body:"December 26 is Santo Stefano, a public holiday in Italy, so check hours before heading anywhere specific. This is the free day in Milan and the one realistic slot for the Last Supper, which still needs booking. Dinner is booked for the evening.",
+  stops:[['Daytime','The Last Supper','To book · timed tickets','https://cenacolovinciano.org/en/'],['7:30 PM','Dinner at Casa Savini Tartufi','Booked for four','https://www.google.com/maps/search/Casa+Savini+Tartufi+Milano']]},
 
- {id:'d7',n:'28',date:'Mon · Dec 28',where:'Milan → Como',title:'Up to the lake',
+ {id:'d7',n:'27',date:'Sun · Dec 27',where:'Milan',title:'La Scala, the Duomo and two good meals',badge:['key','★ Full day'],
+  vibe:'Everything today is booked.',
+  body:"A full day with four bookings: a small-group tour of the La Scala Museum in the morning, lunch at La Volta at RH Milan, a guided fast-track tour of the Duomo in English in the afternoon, and dinner.",
+  stops:[['9:30 AM','La Scala Museum tour','Small-group tour · booked for four','https://www.google.com/maps/search/Museo+Teatrale+alla+Scala'],['12:00 PM','Lunch at La Volta at RH Milan','Booked for four','https://www.google.com/maps/search/RH+Milan+Corso+Venezia'],['3:15 PM','Meet the Duomo guide','Next to the Duomo Infopoint, on the right side of the cathedral as you face it','https://www.google.com/maps/search/Duomo+di+Milano'],['3:30 PM','Duomo guided tour','Fast-track, in English · booked'],['7:00 PM','Dinner at Piazza Repubblica','Booked for four','https://www.google.com/maps/search/Ristorante+Piazza+Repubblica+Milano']]},
+
+ {id:'d8',n:'28',date:'Mon · Dec 28',where:'Milan → Como',title:'Up to the lake',
   vibe:'Trade the city for the water.',
   body:"Check out of the Milan apartment by 11 AM and head north to Como, under an hour by train. The Como apartment is in the pedestrian old town, a short walk from the lake, with check-in from 4 PM.",
   stops:[['By 11 AM','Check out in Milan','Bags packed'],['Midday','Milan to Como','How we get there is still to plan','https://www.google.com/maps/dir/Milan/Como'],['From 4 PM','Check in to the Como apartment','Old town, pedestrian area · someone meets us there'],['Evening','Como old town and lakefront','Easy first walk','https://www.google.com/maps/search/Como+lakefront'],['7:00 PM','Dinner at Yama-Sushi','Booked for four','https://www.google.com/maps/search/Yama+Sushi+Como']]},
 
- {id:'d8',n:'29',date:'Tue · Dec 29',where:'Lake Como',title:'By ferry to Menaggio',badge:['key','★ Lake day'],
+ {id:'d9',n:'29',date:'Tue · Dec 29',where:'Lake Como',title:'By ferry to Menaggio',badge:['key','★ Lake day'],
   vibe:'Winter light on the water.',
   body:"A day out on the lake. The plan is the slow ferry up to Menaggio in the morning, a late lunch there, and the fast boat back to Como before dark. Ferry tickets still need buying. If there is time in Como, Jenifer has two ideas for a view: the funicular up to Brunate or the cable car from Argegno to Pigra.",
-  stops:[['10:50 AM','Slow ferry, Como to Menaggio','Tickets to buy','https://www.navigazionelaghi.it/en/'],['2:00 PM','Lunch at La Grolla, Menaggio','Booked for four','https://www.google.com/maps/search/La+Grolla+Menaggio'],['4:54 PM','Fast boat back to Como','Tickets to buy'],['Idea','Brunate funicular or Pigra cable car','Which one, and when, still open','https://www.google.com/maps/search/Funicolare+Como+Brunate'],['Evening','Last night','Pack for the flight home']]},
+  stops:[['10:50 AM','Slow ferry, Como to Menaggio','Time from the ferry operator, to recheck nearer the day · tickets to buy','https://www.navigazionelaghi.it/en/'],['2:00 PM','Lunch at La Grolla, Menaggio','Booked for four','https://www.google.com/maps/search/La+Grolla+Menaggio'],['4:54 PM','Fast boat back to Como','Time from the ferry operator, to recheck nearer the day · tickets to buy'],['Idea','Brunate funicular or Pigra cable car','Which one, and when, still open','https://www.google.com/maps/search/Funicolare+Como+Brunate'],['Evening','Last night','Pack for the flight home']]},
 
- {id:'d9',n:'30',date:'Wed · Dec 30',where:'Como → San Francisco',title:'Fly home',badge:['fly','✈ Travel day'],
+ {id:'d10',n:'30',date:'Wed · Dec 30',where:'Como → San Francisco',title:'Fly home',badge:['fly','✈ Travel day'],
   vibe:'All four, same flights, home by bedtime.',
-  body:"Check out in Como by 11 AM and drive to Malpensa, about an hour away. Everyone flies home together through Frankfurt. The layover is short and includes passport control, so move straight to the next gate. You gain nine hours flying west and land the same evening.",
-  stops:[['By 10:30 AM','Leave Como for Malpensa','Check out by 11 AM · car to the airport still to book','https://www.milanomalpensa-airport.com/en'],['2:40 PM','Lufthansa LH5637 to Frankfurt','Row 10','https://www.lufthansa.com/'],['4:00 PM','Land Frankfurt','1h 25m to connect — passport control on the way'],['5:25 PM','LH9408 to San Francisco','Flown by United','https://www.united.com/'],['8:10 PM','Land SFO','Home']]},
+  body:"Check out in Como by 11 AM and head to Malpensa for the 2:40 PM flight. The drive is roughly an hour, and the car is still to book. Everyone flies home together through Frankfurt. The layover is short and includes passport control, so move straight to the next gate. You gain nine hours flying west and land the same evening.",
+  stops:[['Morning','Leave Como for Malpensa','Check out by 11 AM · departure time to set once the car is booked','https://www.milanomalpensa-airport.com/en'],['2:40 PM','Lufthansa LH5637 to Frankfurt','Row 10','https://www.lufthansa.com/'],['4:00 PM','Land Frankfurt','1h 25m to connect — passport control on the way'],['5:25 PM','LH9408 to San Francisco','Flown by United','https://www.united.com/'],['8:10 PM','Land SFO','Home']]},
 ];
 
 const root=document.getElementById('days');
-const DK='israel-milan-2026-days-v2';
+const DK='israel-milan-2026-days-v3';
 let dsaved={};
 try{dsaved=JSON.parse(localStorage.getItem(DK))||{}}catch(e){}
 
