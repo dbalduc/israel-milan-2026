@@ -242,10 +242,10 @@
   <div class="card">
     <div class="h"><span class="ico" style="background:var(--olive)">🚆</span> Getting around</div>
     <div class="status-row"><span class="nm">Israel · Dec 21 – 24</span><span class="pill booked">Jason ✓</span></div>
-    <div class="status-row"><span class="nm">Sage's Malpensa arrival · Dec 24, 6:30 PM</span><span class="pill todo">to plan</span></div>
-    <div class="status-row"><span class="nm">Malpensa → Milan · Dec 24, after 9:10 PM</span><span class="pill todo">to plan</span></div>
+    <div class="status-row"><span class="nm">Sage's Malpensa arrival · Dec 24</span><span class="pill booked">done ✓</span></div>
+    <div class="status-row"><span class="nm">Malpensa → Milan · Dec 24</span><span class="pill booked">done ✓</span></div>
     <div class="status-row"><span class="nm">Milan → Como · Dec 28</span><span class="pill todo">to plan</span></div>
-    <div class="status-row"><span class="nm">Ferry Como ⇄ Menaggio · Dec 29</span><span class="pill todo">tickets to buy</span></div>
+    <div class="status-row"><span class="nm">Boat on Lake Como · Dec 29</span><span class="pill todo">plan open</span></div>
     <div class="status-row"><span class="nm">Como → Malpensa · Dec 30, morning</span><span class="pill todo">to plan</span></div>
   </div>
 
@@ -254,7 +254,7 @@
     <div class="h"><span class="ico" style="background:var(--brick)">🍽</span> Meals &amp; outings</div>
     <div class="legs">
       <div>
-        <div class="status-row"><span class="nm">Mon Dec 21 · Dinner in Tel Aviv</span><span class="pill todo">spot picked</span></div>
+        <div class="status-row"><span class="nm">Mon Dec 21 · Dinner in Tel Aviv</span><span class="pill booked">done ✓</span></div>
         <div class="status-row"><span class="nm">Fri Dec 25 · 7:00 PM · Christmas dinner at Osteria della Concordia</span><span class="pill booked">booked ✓</span></div>
         <div class="status-row"><span class="nm">Sat Dec 26 · 10:00 AM · Fondazione Prada</span><span class="pill booked">tickets ✓</span></div>
         <div class="status-row"><span class="nm">Sat Dec 26 · 1:00 PM · Lunch at PanEVO</span><span class="pill todo">confirming</span></div>
@@ -264,14 +264,15 @@
       <div>
         <div class="status-row"><span class="nm">Sun Dec 27 · 9:30 AM · La Scala Museum tour</span><span class="pill booked">booked ✓</span></div>
         <div class="status-row"><span class="nm">Sun Dec 27 · 12:00 PM · Lunch at La Volta at RH Milan</span><span class="pill booked">booked ✓</span></div>
+        <div class="status-row"><span class="nm">Sun Dec 27 · After lunch · San Maurizio al Monastero Maggiore</span><span class="pill todo">walk-in</span></div>
         <div class="status-row"><span class="nm">Sun Dec 27 · 3:30 PM · Duomo guided tour</span><span class="pill booked">booked ✓</span></div>
         <div class="status-row"><span class="nm">Sun Dec 27 · After the Duomo · Starbucks Reserve Roastery</span><span class="pill todo">walk-in</span></div>
         <div class="status-row"><span class="nm">Sun Dec 27 · 8:00 PM · Dinner at Giardino Cordusio</span><span class="pill booked">booked ✓</span></div>
       </div>
       <div>
         <div class="status-row"><span class="nm">Mon Dec 28 · 7:00 PM · Dinner at Yama-Sushi, Como</span><span class="pill booked">booked ✓</span></div>
-        <div class="status-row"><span class="nm">Tue Dec 29 · 2:00 PM · Lunch at La Grolla, Menaggio</span><span class="pill booked">booked ✓</span></div>
-        <div class="status-row"><span class="nm">Tue Dec 29 · Ferry to Menaggio and back</span><span class="pill todo">tickets to buy</span></div>
+        <div class="status-row"><span class="nm">Tue Dec 29 · Daytime · Out on the lake</span><span class="pill todo">plan open</span></div>
+        <div class="status-row"><span class="nm">Tue Dec 29 · 7:00 PM · Dinner at Meat, Cernobbio</span><span class="pill booked">booked ✓</span></div>
         <div class="status-row"><span class="nm">Como · Brunate funicular or Pigra cable car</span><span class="pill todo">idea</span></div>
       </div>
     </div>
@@ -280,8 +281,8 @@
   <!-- TO DO -->
   <div class="card">
     <div class="h"><span class="ico" style="background:var(--mist)">📋</span> Before we go</div>
-    <div class="status-row"><span class="nm">Tell the Milan apartment our arrival time</span><span class="pill todo">to do</span></div>
-    <div class="status-row"><span class="nm">Pick seats on LY48 (free on this fare)</span><span class="pill todo">to do</span></div>
+    <div class="status-row"><span class="nm">Tell the Milan apartment our arrival time</span><span class="pill booked">done ✓</span></div>
+    <div class="status-row"><span class="nm">Pick seats on LY48 (free on this fare)</span><span class="pill booked">done ✓</span></div>
     <div class="status-row"><span class="nm">Pick four seats together, Frankfurt → SFO</span><span class="pill todo">to do</span></div>
     <div class="status-row"><span class="nm">Confirm checked bags for the flight home</span><span class="pill todo">to do</span></div>
     <div class="status-row"><span class="nm">Check ticket names match passports</span><span class="pill todo">to do</span></div>
@@ -338,18 +339,18 @@ const days=[
 
  {id:'d7',n:'27',date:'Sun · Dec 27',where:'Milan',title:'La Scala, the Duomo and two good meals',badge:['key','★ Full day'],
   vibe:'A full day, all booked.',
-  body:"A full day: a small-group tour of the La Scala Museum in the morning, lunch at La Volta at RH Milan, a guided fast-track tour of the Duomo in English in the afternoon, a stop at the Starbucks Reserve Roastery afterwards, and dinner at Giardino Cordusio at 8:00 PM, on the same square as the Roastery. Jenifer also wants to fit in Palazzo Francesco Turati at some point today.",
-  stops:[['9:30 AM','La Scala Museum tour','Small-group tour · booked for four','https://www.google.com/maps/search/Museo+Teatrale+alla+Scala'],['12:00 PM','Lunch at La Volta at RH Milan','Booked for four','https://www.google.com/maps/search/RH+Milan+Corso+Venezia'],['3:15 PM','Meet the Duomo guide','Next to the Duomo Infopoint, on the right side of the cathedral as you face it','https://www.google.com/maps/search/Duomo+di+Milano'],['3:30 PM','Duomo guided tour','Fast-track, in English · booked'],['Sometime','Palazzo Francesco Turati','No time set','https://www.google.com/maps/search/Palazzo+Turati+Milano'],['After','Starbucks Reserve Roastery','A short walk from the Duomo · no booking','https://www.google.com/maps/search/Starbucks+Reserve+Roastery+Milano'],['8:00 PM','Dinner at Giardino Cordusio','Piazza Cordusio · booked for four','https://www.google.com/maps/search/Giardino+Cordusio+Milano']]},
+  body:"A full day: a small-group tour of the La Scala Museum in the morning, lunch at La Volta at RH Milan, a quick walk-in visit to the frescoed church of San Maurizio if time allows, a guided fast-track tour of the Duomo in English in the afternoon, a stop at the Starbucks Reserve Roastery afterwards, and dinner at Giardino Cordusio at 8:00 PM, on the same square as the Roastery. Jenifer also wants to fit in Palazzo Francesco Turati at some point today.",
+  stops:[['9:30 AM','La Scala Museum tour','Small-group tour · booked for four','https://www.google.com/maps/search/Museo+Teatrale+alla+Scala'],['12:00 PM','Lunch at La Volta at RH Milan','Booked for four','https://www.google.com/maps/search/RH+Milan+Corso+Venezia'],['After lunch','San Maurizio al Monastero Maggiore','The fully frescoed church on Corso Magenta · free, no booking · only if time allows','https://www.google.com/maps/search/San+Maurizio+al+Monastero+Maggiore+Milano'],['3:15 PM','Meet the Duomo guide','Next to the Duomo Infopoint, on the right side of the cathedral as you face it','https://www.google.com/maps/search/Duomo+di+Milano'],['3:30 PM','Duomo guided tour','Fast-track, in English · booked'],['Sometime','Palazzo Francesco Turati','No time set','https://www.google.com/maps/search/Palazzo+Turati+Milano'],['After','Starbucks Reserve Roastery','A short walk from the Duomo · no booking','https://www.google.com/maps/search/Starbucks+Reserve+Roastery+Milano'],['8:00 PM','Dinner at Giardino Cordusio','Piazza Cordusio · booked for four','https://www.google.com/maps/search/Giardino+Cordusio+Milano']]},
 
  {id:'d8',n:'28',date:'Mon · Dec 28',where:'Milan → Como',title:'Up to the lake',
   vibe:'Trade the city for the water.',
   body:"Check out of the Milan apartment by 11 AM and head north to Como, under an hour by train. The Como apartment is in the pedestrian old town, a short walk from the lake, with check-in from 4 PM.",
   stops:[['By 11 AM','Check out in Milan','Bags packed'],['Midday','Milan to Como','How we get there is still to plan','https://www.google.com/maps/dir/Milan/Como'],['From 4 PM','Check in to the Como apartment','Old town, pedestrian area · someone meets us there'],['Evening','Como old town and lakefront','Easy first walk','https://www.google.com/maps/search/Como+lakefront'],['7:00 PM','Dinner at Yama-Sushi','Booked for four','https://www.google.com/maps/search/Yama+Sushi+Como']]},
 
- {id:'d9',n:'29',date:'Tue · Dec 29',where:'Lake Como',title:'By ferry to Menaggio',badge:['key','★ Lake day'],
+ {id:'d9',n:'29',date:'Tue · Dec 29',where:'Lake Como',title:'A day on the lake',badge:['key','★ Lake day'],
   vibe:'Winter light on the water.',
-  body:"A day out on the lake. The plan is the slow ferry up to Menaggio in the morning, a late lunch there, and the fast boat back to Como before dark. Ferry tickets still need buying. If there is time in Como, Jenifer has two ideas for a view: the funicular up to Brunate or the cable car from Argegno to Pigra.",
-  stops:[['10:50 AM','Slow ferry, Como to Menaggio','Time from the ferry operator, to recheck nearer the day · tickets to buy','https://www.navigazionelaghi.it/en/'],['2:00 PM','Lunch at La Grolla, Menaggio','Booked for four','https://www.google.com/maps/search/La+Grolla+Menaggio'],['4:54 PM','Fast boat back to Como','Time from the ferry operator, to recheck nearer the day · tickets to buy'],['Idea','Brunate funicular or Pigra cable car','Which one, and when, still open','https://www.google.com/maps/search/Funicolare+Como+Brunate'],['Evening','Last night','Pack for the flight home']]},
+  body:"A day out on the lake, with the daytime still open. The lunch booked in Menaggio fell through, so we are choosing between the original ferry trip to Menaggio with a new lunch spot and a morning in Bellagio. Either way we are back by early evening for dinner at Meat in Cernobbio, the next town up the shore from Como. If there is time in Como, Jenifer has two ideas for a view: the funicular up to Brunate or the cable car from Argegno to Pigra.",
+  stops:[['Morning','By boat up the lake','Menaggio or Bellagio, still deciding · tickets to buy','https://www.navigazionelaghi.it/en/'],['Idea','Brunate funicular or Pigra cable car','Which one, and when, still open','https://www.google.com/maps/search/Funicolare+Como+Brunate'],['By 6 PM','Back in Como','Time to change before dinner'],['7:00 PM','Dinner at Meat, Cernobbio','Booked for four · about 10 minutes from Como by taxi','https://www.google.com/maps/search/Meat+Cernobbio'],['Evening','Last night','Pack for the flight home']]},
 
  {id:'d10',n:'30',date:'Wed · Dec 30',where:'Como → San Francisco',title:'Fly home',badge:['fly','✈ Travel day'],
   vibe:'All four, same flights, home by bedtime.',
@@ -358,7 +359,7 @@ const days=[
 ];
 
 const root=document.getElementById('days');
-const DK='israel-milan-2026-days-v6';
+const DK='israel-milan-2026-days-v7';
 let dsaved={};
 try{dsaved=JSON.parse(localStorage.getItem(DK))||{}}catch(e){}
 
