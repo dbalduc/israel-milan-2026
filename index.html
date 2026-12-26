@@ -245,9 +245,9 @@
     <div class="status-row"><span class="nm">Israel · Dec 21 – 24</span><span class="pill booked">Jason ✓</span></div>
     <div class="status-row"><span class="nm">Sage's Malpensa arrival · Dec 24</span><span class="pill booked">done ✓</span></div>
     <div class="status-row"><span class="nm">Malpensa → Milan · Dec 24</span><span class="pill booked">done ✓</span></div>
-    <div class="status-row"><span class="nm">Milan → Como · Dec 28</span><span class="pill todo">to plan</span></div>
+    <div class="status-row"><span class="nm">Milan → Como · Dec 28 · 11:43 AM train from Cadorna</span><span class="pill booked">train picked ✓</span></div>
     <div class="status-row"><span class="nm">Boat on Lake Como · Dec 29</span><span class="pill todo">plan open</span></div>
-    <div class="status-row"><span class="nm">Como → Malpensa · Dec 30, morning</span><span class="pill todo">to plan</span></div>
+    <div class="status-row"><span class="nm">Como → Malpensa · Dec 30 · 10:16 AM train, change at Saronno</span><span class="pill booked">train picked ✓</span></div>
   </div>
 
   <!-- PLANS -->
@@ -345,8 +345,8 @@ const days=[
 
  {id:'d8',n:'28',date:'Mon · Dec 28',where:'Milan → Como',title:'Up to the lake',
   vibe:'Trade the city for the water.',
-  body:"Check out of the Milan apartment by 11 AM and head north to Como, under an hour by train. The Como apartment is in the pedestrian old town, a short walk from the lake, with check-in from 4 PM.",
-  stops:[['By 11 AM','Check out in Milan','Bags packed'],['Midday','Milan to Como','How we get there is still to plan','https://www.google.com/maps/dir/Milan/Como'],['From 4 PM','Check in to the Como apartment','Old town, pedestrian area · someone meets us there'],['Evening','Como old town and lakefront','Easy first walk','https://www.google.com/maps/search/Como+lakefront'],['7:00 PM','Dinner at Yama-Sushi','Booked for four','https://www.google.com/maps/search/Yama+Sushi+Como']]},
+  body:"Check out of the Milan apartment by 11 AM and take the 11:43 train from Milano Cadorna, which reaches Como Lago at 12:44. The station is on the lakefront, a short walk from the apartment. The Como apartment is in the pedestrian old town, a short walk from the lake, with check-in from 4 PM.",
+  stops:[['By 11 AM','Check out in Milan','Bags packed'],['11:43 AM','Train from Milano Cadorna','Arrives Como Lago 12:44 PM · tickets are digital, in the Trenord app','https://www.google.com/maps/search/Milano+Cadorna+station'],['12:44 PM','Arrive Como Lago','Lunch and a first look at the lake while we wait for check-in','https://www.google.com/maps/search/Como+Lago+station'],['From 4 PM','Check in to the Como apartment','Old town, pedestrian area · someone meets us there'],['Evening','Como old town and lakefront','Easy first walk','https://www.google.com/maps/search/Como+lakefront'],['7:00 PM','Dinner at Yama-Sushi','Booked for four','https://www.google.com/maps/search/Yama+Sushi+Como']]},
 
  {id:'d9',n:'29',date:'Tue · Dec 29',where:'Lake Como',title:'A day on the lake',badge:['key','★ Lake day'],
   vibe:'Winter light on the water.',
@@ -355,12 +355,12 @@ const days=[
 
  {id:'d10',n:'30',date:'Wed · Dec 30',where:'Como → San Francisco',title:'Fly home',badge:['fly','✈ Travel day'],
   vibe:'All four, same flights, home by bedtime.',
-  body:"Check out in Como by 11 AM and head to Malpensa for the 2:40 PM flight. The drive is roughly an hour, and the car is still to book. Everyone flies home together through Frankfurt. The layover is short and includes passport control, so move straight to the next gate. You gain nine hours flying west and land the same evening.",
-  stops:[['Morning','Leave Como for Malpensa','Check out by 11 AM · departure time to set once the car is booked','https://www.milanomalpensa-airport.com/en'],['2:40 PM','Lufthansa LH5637 to Frankfurt','Row 10','https://www.lufthansa.com/'],['4:00 PM','Land Frankfurt','1h 25m to connect — passport control on the way'],['5:25 PM','LH9408 to San Francisco','Flown by United','https://www.united.com/'],['8:10 PM','Land SFO','Home']]},
+  body:"Leave the Como apartment by 10 AM for the 10:16 train from Como Lago. Change at Saronno, with 20 minutes to connect, and arrive at Malpensa Terminal 1 at 11:34 AM, three hours before the 2:40 PM flight. Everyone flies home together through Frankfurt. The layover is short and includes passport control, so move straight to the next gate. You gain nine hours flying west and land the same evening.",
+  stops:[['10:16 AM','Train from Como Lago','Leave the apartment by 10:00 · change at Saronno (arrive 10:56, depart 11:16)','https://www.google.com/maps/search/Como+Lago+station'],['11:34 AM','Arrive Malpensa Terminal 1','Check in and drop bags','https://www.milanomalpensa-airport.com/en'],['2:40 PM','Lufthansa LH5637 to Frankfurt','Row 10','https://www.lufthansa.com/'],['4:00 PM','Land Frankfurt','1h 25m to connect — passport control on the way'],['5:25 PM','LH9408 to San Francisco','Flown by United','https://www.united.com/'],['8:10 PM','Land SFO','Home']]},
 ];
 
 const root=document.getElementById('days');
-const DK='israel-milan-2026-days-v7';
+const DK='israel-milan-2026-days-v8';
 let dsaved={};
 try{dsaved=JSON.parse(localStorage.getItem(DK))||{}}catch(e){}
 
