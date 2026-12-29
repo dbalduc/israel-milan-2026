@@ -246,7 +246,7 @@
     <div class="status-row"><span class="nm">Sage's Malpensa arrival · Dec 24</span><span class="pill booked">done ✓</span></div>
     <div class="status-row"><span class="nm">Malpensa → Milan · Dec 24</span><span class="pill booked">done ✓</span></div>
     <div class="status-row"><span class="nm">Milan → Como · Dec 28 · 11:43 AM train from Cadorna</span><span class="pill booked">train picked ✓</span></div>
-    <div class="status-row"><span class="nm">Como → Lenno and back · Dec 29</span><span class="pill todo">to plan</span></div>
+    <div class="status-row"><span class="nm">Como → Lenno · Dec 29 · 10:50 AM boat</span><span class="pill booked">tickets ✓</span></div>
     <div class="status-row"><span class="nm">Como → Malpensa · Dec 30 · 10:16 AM train, change at Saronno</span><span class="pill booked">train picked ✓</span></div>
   </div>
 
@@ -273,7 +273,7 @@
       <div>
         <div class="status-row"><span class="nm">Mon Dec 28 · 7:00 PM · Dinner at Yama-Sushi, Como</span><span class="pill booked">booked ✓</span></div>
         <div class="status-row"><span class="nm">Tue Dec 29 · 2:00 PM · Villa del Balbianello gardens</span><span class="pill booked">tickets ✓</span></div>
-        <div class="status-row"><span class="nm">Tue Dec 29 · 7:00 PM · Dinner at Meat, Cernobbio</span><span class="pill booked">booked ✓</span></div>
+        <div class="status-row"><span class="nm">Tue Dec 29 · Evening · Last dinner in Como</span><span class="pill todo">winging it</span></div>
         <div class="status-row"><span class="nm">Como · Brunate funicular or Pigra cable car</span><span class="pill todo">idea</span></div>
       </div>
     </div>
@@ -350,8 +350,8 @@ const days=[
 
  {id:'d9',n:'29',date:'Tue · Dec 29',where:'Lake Como',title:'A day on the lake',badge:['key','★ Lake day'],
   vibe:'Winter light on the water.',
-  body:"The day is built around Villa del Balbianello, the villa on a wooded point at Lenno where scenes from Star Wars and a James Bond film were shot. We have garden tickets for 2:00 PM. The villa is reached from Lenno on foot, about 25 minutes on a path that climbs, so wear walking shoes. On the way back we stop in Cernobbio, on the same shore road, for dinner at Meat.",
-  stops:[['Late morning','Como to Lenno','About an hour up the west shore · bus or boat, still to settle','https://www.google.com/maps/dir/Como/Lenno'],['Around 1 PM','Lunch in Lenno','Something quick by the lakefront'],['1:30 PM','Walk to the villa','About 25 minutes, partly uphill on gravel','https://www.google.com/maps/search/Villa+del+Balbianello'],['2:00 PM','Villa del Balbianello gardens','Four tickets, timed entry · do not be late','https://www.google.com/maps/search/Villa+del+Balbianello'],['Late afternoon','Back down the shore to Cernobbio','Same road as the morning'],['7:00 PM','Dinner at Meat, Cernobbio','Booked for four · about 10 minutes from Como by taxi','https://www.google.com/maps/search/Meat+Cernobbio'],['Evening','Last night','Pack for the flight home']]},
+  body:"The day is built around Villa del Balbianello, the villa on a wooded point at Lenno where scenes from Star Wars and a James Bond film were shot. We have garden tickets for 2:00 PM. The villa is reached from Lenno on foot, about 25 minutes on a path that climbs, so wear walking shoes. Then a boat back down the lake to Como for a last dinner, wherever looks good.",
+  stops:[['10:50 AM','Boat from Como to Lenno','The slow boat up the western shore · arrives 12:05 PM','https://www.google.com/maps/dir/Como/Lenno'],['Around 1 PM','Lunch in Lenno','Something quick by the lakefront'],['1:30 PM','Walk to the villa','About 25 minutes, partly uphill on gravel','https://www.google.com/maps/search/Villa+del+Balbianello'],['2:00 PM','Villa del Balbianello gardens','Four tickets, timed entry · do not be late','https://www.google.com/maps/search/Villa+del+Balbianello'],['Late afternoon','Boat back to Como','From the Lenno pier · buy tickets there'],['Evening','Dinner in Como','No booking · winging it'],['Evening','Last night','Pack for the flight home']]},
 
  {id:'d10',n:'30',date:'Wed · Dec 30',where:'Como → San Francisco',title:'Fly home',badge:['fly','✈ Travel day'],
   vibe:'All four, same flights, home by bedtime.',
@@ -360,7 +360,7 @@ const days=[
 ];
 
 const root=document.getElementById('days');
-const DK='israel-milan-2026-days-v11';
+const DK='israel-milan-2026-days-v12';
 let dsaved={};
 try{dsaved=JSON.parse(localStorage.getItem(DK))||{}}catch(e){}
 
