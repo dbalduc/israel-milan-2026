@@ -247,7 +247,7 @@
     <div class="status-row"><span class="nm">Malpensa → Milan · Dec 24</span><span class="pill booked">done ✓</span></div>
     <div class="status-row"><span class="nm">Milan → Como · Dec 28 · 11:43 AM train from Cadorna</span><span class="pill booked">train picked ✓</span></div>
     <div class="status-row"><span class="nm">Como → Lenno · Dec 29 · 10:50 AM boat</span><span class="pill booked">tickets ✓</span></div>
-    <div class="status-row"><span class="nm">Como → Malpensa · Dec 30 · 10:16 AM train, change at Saronno</span><span class="pill booked">train picked ✓</span></div>
+    <div class="status-row"><span class="nm">Como → Malpensa · Dec 30 · Private van from the apartment</span><span class="pill booked">booked ✓</span></div>
   </div>
 
   <!-- PLANS -->
@@ -355,12 +355,12 @@ const days=[
 
  {id:'d10',n:'30',date:'Wed · Dec 30',where:'Como → San Francisco',title:'Fly home',badge:['fly','✈ Travel day'],
   vibe:'All four, same flights, home by bedtime.',
-  body:"Leave the Como apartment by 10 AM for the 10:16 train from Como Lago. Change at Saronno, with 20 minutes to connect, and arrive at Malpensa Terminal 1 at 11:34 AM, three hours before the 2:40 PM flight. Everyone flies home together through Frankfurt. The layover is short and includes passport control, so move straight to the next gate. You gain nine hours flying west and land the same evening.",
-  stops:[['10:16 AM','Train from Como Lago','Leave the apartment by 10:00 · change at Saronno (arrive 10:56, depart 11:16)','https://www.google.com/maps/search/Como+Lago+station'],['11:34 AM','Arrive Malpensa Terminal 1','Check in and drop bags','https://www.milanomalpensa-airport.com/en'],['2:40 PM','Lufthansa LH5637 to Frankfurt','Row 10','https://www.lufthansa.com/'],['4:00 PM','Land Frankfurt','1h 25m to connect — passport control on the way'],['5:25 PM','LH9408 to San Francisco','Flown by United','https://www.united.com/'],['8:10 PM','Land SFO','Home']]},
+  body:"A private van picks us up at the Como apartment in the morning, bags and all, and drives straight to Malpensa Terminal 1, about an hour away, in good time for the 2:40 PM flight. Everyone flies home together through Frankfurt. The layover is short and includes passport control, so move straight to the next gate. You gain nine hours flying west and land the same evening.",
+  stops:[['Morning','Van from the apartment','Bags packed and at the door · pickup time on the booking voucher'],['About an hour later','Arrive Malpensa Terminal 1','Check in and drop bags','https://www.milanomalpensa-airport.com/en'],['2:40 PM','Lufthansa LH5637 to Frankfurt','Row 10','https://www.lufthansa.com/'],['4:00 PM','Land Frankfurt','1h 25m to connect — passport control on the way'],['5:25 PM','LH9408 to San Francisco','Flown by United','https://www.united.com/'],['8:10 PM','Land SFO','Home']]},
 ];
 
 const root=document.getElementById('days');
-const DK='israel-milan-2026-days-v12';
+const DK='israel-milan-2026-days-v13';
 let dsaved={};
 try{dsaved=JSON.parse(localStorage.getItem(DK))||{}}catch(e){}
 
